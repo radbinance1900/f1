@@ -3,6 +3,7 @@ import { PodiumSection } from "@/components/podium-section"
 import { ConstructorsSection } from "@/components/constructors-section"
 import { DriversSection } from "@/components/drivers-section"
 import { SiteFooter } from "@/components/site-footer"
+import { F1Chatbot } from "@/components/f1-chatbot"
 
 export default function Page() {
   return (
@@ -12,6 +13,7 @@ export default function Page() {
       <ConstructorsSection />
       <DriversSection />
       <SiteFooter />
+      <F1Chatbot />
     </main>
   )
 }
